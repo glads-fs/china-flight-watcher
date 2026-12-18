@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>China Flight Watcher</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+    .sub { color: #59636e; margin-top: 0; }
+    li { margin: 0.3rem 0; }
+    footer { margin-top: 3rem; color: #59636e; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>✈️ China Flight Watcher</h1>
+  <p class="sub">Monitor pessoal de preços de passagens aéreas de São Paulo para a China.</p>
+
+  <p>Projeto pessoal, para uso próprio. O app roda em segundo plano e avisa no celular quando aparecem passagens
+     de ida e volta abaixo de um preço-limite, nas datas de interesse.</p>
+
+  <h2>Como funciona</h2>
+  <ul>
+    <li><strong>Sites de promoção:</strong> lê os feeds públicos de sites de promoções de passagens e identifica posts sobre a China.</li>
+    <li><strong>Varredura de preços:</strong> consulta preços em cache da Aviasales Data API (Travelpayouts) e o Google Travel Explore.</li>
+    <li><strong>Confirmação:</strong> antes de avisar, confere o preço atual no Google Flights e no Skyscanner.</li>
+    <li><strong>Aviso:</strong> envia uma notificação push para o celular.</li>
+  </ul>
+
+  <p>Destinos monitorados: Guangzhou, Shenzhen, Pequim, Xangai, Hong Kong, Chengdu e Macau.</p>
+
+  <footer>Projeto pessoal, sem fins comerciais.</footer>
+</body>
+</html>
